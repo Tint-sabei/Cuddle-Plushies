@@ -1,0 +1,56 @@
+.banner-img {
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+  border-radius: 24px;
+}
+
+.locations {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.summary dl {
+  margin: 0 0 16px;
+}
+
+.summary dt {
+  font-weight: 800;
+  margin-top: 8px;
+}
+
+.summary dd {
+  margin: 0;
+}
+
+.status {
+  font-weight: 800;
+  color: var(--accent);
+}
+
+.market dt {
+  font-family: 'Fredoka', sans-serif;
+  font-size: 1.1rem;
+  margin-top: 14px;
+}
+
+.market dd {
+  margin: 0;
+  color: #6d5a5f;
+}
+
+@media (max-width: 900px) {
+  .locations {
+    grid-template-columns: 1fr;
+  }
+  .row {
+    grid-template-columns: 1fr;
+  }
+}

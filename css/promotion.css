@@ -1,0 +1,103 @@
+.sale-banner {
+  background: var(--accent);
+  color: #fff;
+  border-radius: 24px;
+  padding: 40px 24px;
+  text-align: center;
+  animation: pulse 3s ease-in-out infinite;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    transform: scale(1);
+    background-color: var(--accent);
+    letter-spacing: 0;
+  }
+  50% {
+    transform: scale(1.025);
+    background-color: var(--accent-dark);
+    letter-spacing: .03em;
+  }
+}
+
+.sale-banner h1 {
+  padding: 0;
+  margin-bottom: .3em;
+}
+
+.countdown {
+  display: flex;
+  gap: 14px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.countdown div {
+  background: rgba(255, 255, 255, .18);
+  border-radius: 14px;
+  padding: 10px 18px;
+  min-width: 84px;
+}
+
+.countdown strong {
+  display: block;
+  font: 500 2rem 'Fredoka', sans-serif;
+}
+
+.stack {
+  display: grid;
+  gap: 16px;
+}
+
+.offer .code {
+  font-weight: 800;
+  color: var(--accent);
+  margin: 0;
+}
+
+.badge-panel {
+  display: grid;
+  justify-items: center;
+  gap: 20px;
+}
+
+#badge {
+  cursor: pointer;
+  max-width: 100%;
+}
+
+/* tables */
+.table-wrap {
+  overflow-x: auto;
+  background: var(--white);
+  border-radius: var(--radius);
+  margin-bottom: 36px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+caption {
+  text-align: left;
+  padding: 16px 20px;
+  font: 500 1.3rem 'Fredoka', sans-serif;
+}
+
+th,
+td {
+  padding: 14px 20px;
+  text-align: left;
+}
+
+th {
+  background: var(--ink);
+  color: #fff;
+  font-family: 'Fredoka', sans-serif;
+  font-weight: 500;
+}
+
+tbody tr:nth-of-type(even) td {
+  background: var(--bg);
+}

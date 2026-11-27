@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Cuddle Plushies</title>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/contact.css">
+  <link rel="icon" type="image/png" href="images/img6.jpg">
+  <script src="js/common.js" defer></script>
+  <script src="js/contact.js" defer></script>
+</head>
+<body class="theme-a">
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="site-header">
+    <div class="container bar">
+      <a class="logo" href="Home.html">
+        <svg class="logo-mark" viewBox="0 0 48 48" width="40" height="40" aria-hidden="true">
+          <path class="face" d="M8 20 12 4l10 8h4l10-8 4 16v14a14 14 0 0 1-14 12h-6A14 14 0 0 1 8 34z"/>
+          <circle class="eye" cx="18" cy="26" r="2.5"/>
+          <circle class="eye" cx="30" cy="26" r="2.5"/>
+          <path class="mouth" d="M22 32q2 2 4 0"/>
+        </svg>
+        <span>Cuddle Plushies</span>
+      </a>
+      <input type="checkbox" id="burger" class="burger" aria-label="Toggle menu">
+      <label for="burger" class="burger-label">Menu</label>
+      <nav aria-label="Main">
+        <ul class="menu">
+          <li class="has-sub">
+            <a href="Home.html">Home</a>
+            <ul class="submenu">
+              <li><a href="Home.html#about">About us</a></li>
+              <li><a href="Home.html#reviews">Reviews</a></li>
+            </ul>
+          </li>
+          <li class="has-sub">
+            <a href="Collection.html">Collection</a>
+            <ul class="submenu">
+              <li><a href="Collection.html">All plushies</a></li>
+              <li><a href="Home.html#new">New arrivals</a></li>
+            </ul>
+          </li>
+          <li><a href="Promotion.html">Promotion</a></li>
+          <li class="has-sub">
+            <a href="Contact.html">Contact</a>
+            <ul class="submenu">
+              <li><a href="Contact.html#locations">Locations</a></li>
+              <li><a href="#social">Social media</a></li>
+            </ul>
+          </li>
+        </ul>
+      </nav>
+      <div class="tools">
+        <div id="account"></div>
+        <button type="button" id="cartToggle" class="btn ghost small" aria-expanded="false" aria-controls="cart">Cart<span id="cartCount">0</span></button>
+      </div>
+    </div>
+  </header>
+  <main id="content">
+    <div class="container">
+      <section class="section pb-sm">
+        <h1>Visit us</h1>
+        <img class="banner-img" src="images/img7.jpg" alt="Plushies displayed in our shop">
+      </section>
+      <section class="section pt-sm" id="locations">
+        <h2>Our shops</h2>
+        <div class="locations">
+          <article class="panel">
+            <h3>Afi Cotroceni</h3>
+            <p>
+              Level 2, near the food court.<br>
+              Phone: 07137510, 07993570<br>
+              Website: <a href="https://www.cuddlepushies.com">www.cuddlepushies.com</a>
+            </p>
+          </article>
+          <article class="panel">
+            <h3>Park Lake</h3>
+            <p>
+              Ground floor, entrance B.<br>
+              Phone: 07137510, 07993570<br>
+              Website: <a href="https://www.cuddlepushies.com">www.cuddlepushies.com</a>
+            </p>
+          </article>
+          <article class="panel">
+            <h3>Mega Mall</h3>
+            <p>
+              1st floor, next to Zara.<br>
+              Phone: 07137510, 07993570<br>
+              Website: <a href="https://www.cuddlepushies.com">www.cuddlepushies.com</a>
+            </p>
+          </article>
+        </div>
+      </section>
+      <section class="section two-col pt-sm">
+        <div>
+          <h2>Send us a message</h2>
+          <form id="contactForm" class="form panel" novalidate>
+            <div class="row">
+              <div class="field required">
+                <label for="fname">First name</label>
+                <input type="text" id="fname" name="fname" autocomplete="given-name">
+                <p class="error"></p>
+              </div>
+              <div class="field required">
+                <label for="lname">Last name</label>
+                <input type="text" id="lname" name="lname" autocomplete="family-name">
+                <p class="error"></p>
+              </div>
+            </div>
+            <div class="row">
+              <div class="field required">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" autocomplete="email">
+                <p class="error"></p>
+              </div>
+              <div class="field">
+                <label for="phone">Phone (optional)</label>
+                <input type="text" id="phone" name="phone" autocomplete="tel">
+                <p class="error"></p>
+              </div>
+            </div>
+            <div class="field required">
+              <label for="subject">Subject</label>
+              <select id="subject" name="subject">
+                <option value="">Choose...</option>
+                <option>Order</option>
+                <option>Delivery</option>
+                <option>Returns</option>
+                <option>Something else</option>
+              </select>
+              <p class="error"></p>
+            </div>
+            <div class="field required" id="methodField">
+              <fieldset>
+                <legend>Reply by</legend>
+                <div class="inline">
+                  <label><input type="radio" name="method" value="email"> Email</label>
+                  <label><input type="radio" name="method" value="phone"> Phone</label>
+                </div>
+              </fieldset>
+              <p class="error"></p>
+            </div>
+            <div class="field required">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" maxlength="500"></textarea>
+              <p class="counter" id="msgCount">0/500</p>
+              <p class="error"></p>
+            </div>
+            <label class="check"><input type="checkbox" name="newsletter"> Send me Christmas offers</label>
+            <div class="field required">
+              <label class="check"><input type="checkbox" name="consent"> You may contact me about this message</label>
+              <p class="error"></p>
+            </div>
+            <button type="submit" class="btn">Send message</button>
+          </form>
+        </div>
+        <aside class="panel market">
+          <h2>Christmas market</h2>
+          <p id="marketPlaceholder">Checking the dates...</p>
+          <dl>
+            <dt>Discounts</dt>
+            <dd>Enjoy up to 30% off on our plushies.</dd>
+            <dt>Fun activities</dt>
+            <dd>Photo booths, lucky draws, and more!</dd>
+            <dt>Date</dt>
+            <dd>28 November to 8 December</dd>
+          </dl>
+        </aside>
+      </section>
+    </div>
+  </main>
+  <aside id="cart" aria-label="Shopping cart" aria-hidden="true">
+    <div class="cart-head">
+      <h2>Your cart</h2>
+      <button type="button" id="cartClose" class="btn ghost small">Close</button>
+    </div>
+    <ul id="cartList"></ul>
+    <div class="cart-foot">
+      <p>Subtotal <span id="cartSub">$0.00</span></p>
+      <p id="cartDiscRow" hidden>Discount <span id="cartDisc"></span></p>
+      <p class="total">Total <span id="cartTotal">$0.00</span></p>
+      <div class="inline">
+        <button type="button" id="checkout" class="btn small">Checkout</button>
+        <button type="button" id="clearCart" class="btn ghost small">Clear cart</button>
+      </div>
+    </div>
+  </aside>
+  <footer class="site-footer">
+    <div class="container">
+      <p>Nr.1-3, Bd. Iuliu Maniu, Sector 6, Bucharest<br>&copy; <span id="year">2026</span> Cuddle Plushies</p>
+      <div class="social" id="social">
+        <a href="#social" aria-label="Facebook">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="12" cy="12" r="10"/>
+            <path d="M13.5 20v-7h2.5M13.5 13H11m2.5 0V10.5A2 2 0 0 1 15.5 8.5H16"/>
+          </svg>
+        </a>
+        <a href="#social" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <rect x="3" y="3" width="18" height="18" rx="5"/>
+            <circle cx="12" cy="12" r="4"/>
+            <circle cx="17.2" cy="6.8" r=".6"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

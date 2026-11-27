@@ -1,0 +1,62 @@
+[
+  {
+    "id": "p1",
+    "name": "Pink Crochet Plushie",
+    "colour": "Pink",
+    "price": 30,
+    "inStock": true,
+    "isNew": true,
+    "image": "images/img2.jpg",
+    "alt": "Pink crochet plushie"
+  },
+  {
+    "id": "p2",
+    "name": "Blue Crochet Plushie",
+    "colour": "Blue",
+    "price": 30,
+    "inStock": true,
+    "isNew": false,
+    "image": "images/img1.jpg",
+    "alt": "Blue crochet plushie"
+  },
+  {
+    "id": "p3",
+    "name": "Green Crochet Plushie",
+    "colour": "Green",
+    "price": 35,
+    "inStock": true,
+    "isNew": true,
+    "image": "images/img3.jpg",
+    "alt": "Green crochet plushie"
+  },
+  {
+    "id": "p4",
+    "name": "Red Crochet Plushie",
+    "colour": "Red",
+    "price": 50,
+    "inStock": true,
+    "isNew": false,
+    "image": "images/img4.jpg",
+    "alt": "Red crochet plushie"
+  },
+  {
+    "id": "p5",
+    "name": "Yellow Crochet Plushie",
+    "colour": "Yellow",
+    "price": 40,
+    "inStock": false,
+    "isNew": false,
+    "image": "images/img6.jpg",
+    "alt": "Yellow crochet plushie"
+  },
+  {
+    "id": "p6",
+    "name": "Mini Pink Crochet Plushie",
+    "colour": "Pink",
+    "price": 20,
+    "inStock": true,
+    "isNew": false,
+    "image": "images/img1.jpg",
+    "alt": "Mini pink crochet plushie"
+  }
+]

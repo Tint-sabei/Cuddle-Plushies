@@ -1,0 +1,100 @@
+.catalog {
+  display: grid;
+  grid-template-columns: 270px 1fr;
+  gap: 32px;
+  align-items: start;
+}
+
+.filters {
+  position: sticky;
+  top: 96px;
+}
+
+#hoverInfo {
+  text-align: left;
+  min-height: 1.4em;
+}
+
+.stock {
+  font-size: .9rem;
+  margin: 0 0 12px;
+}
+
+.stock.in {
+  color: #1f6b3f;
+}
+
+.stock.out {
+  color: #9a2b2b;
+}
+
+.card-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.card-actions label {
+  margin: 0;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.qty {
+  width: 62px;
+}
+
+/* quick view */
+.overlay {
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  background: rgba(58, 42, 46, .6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  z-index: 60;
+}
+
+.modal {
+  background: #fff;
+  border-radius: 24px;
+  max-width: 720px;
+  width: 100%;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  overflow: hidden;
+}
+
+.modal img {
+  height: 100%;
+  min-height: 280px;
+  object-fit: cover;
+}
+
+.modal .body {
+  padding: 32px;
+  display: grid;
+  gap: 12px;
+  align-content: center;
+}
+
+.modal .body p {
+  margin: 0;
+}
+
+@media (max-width: 900px) {
+  .catalog,
+  .modal {
+    grid-template-columns: 1fr;
+  }
+  .filters {
+    position: static;
+  }
+}

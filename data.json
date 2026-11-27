@@ -1,0 +1,14 @@
+[
+  {
+    "name": "Christmas Discount",
+    "description": "30% off all items!",
+    "code": "CAT30",
+    "percent": 30
+  },
+  {
+    "name": "New Year Sale",
+    "description": "Buy one get one free on selected items.",
+    "code": null,
+    "percent": 0
+  }
+]
