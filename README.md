@@ -2,6 +2,18 @@
 
 A small multi-page website for a handmade crochet plushie shop, built with plain HTML, CSS and JavaScript.
 
+## Preview
+
+<table>
+  <tr>
+    <td align="center"><img src="docs/home.png" width="220" alt="Home page"><br><sub>Home</sub></td>
+    <td align="center"><img src="docs/collection.png" width="220" alt="Collection page"><br><sub>Collection</sub></td>
+    <td align="center"><img src="docs/promotion.png" width="220" alt="Promotion page"><br><sub>Promotion</sub></td>
+    <td align="center"><img src="docs/contact.png" width="220" alt="Contact page"><br><sub>Contact</sub></td>
+  </tr>
+</table>
+
+
 ## Pages
 
 | Page | What it does |
@@ -19,7 +31,7 @@ Home.html  Collection.html  Promotion.html  Contact.html  Login.html
 products.json   data.json   users.json
 css/   base.css (shared) + one file per page
 js/    common.js (shared) + one file per page
-images/  poze/
+images/  
 ```
 
 Every page loads `css/base.css` and `js/common.js`, followed by its own CSS and JS file (for example `css/home.css` and `js/home.js`).
