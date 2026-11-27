@@ -1,7 +1,5 @@
 # Website credits
 
-Cuddle Plushies uses the following third-party images. Thank you to the photographers and designers who made them available.
-
 ## Images from Freepik (Magnific)
 
 All images in this section are used under the **Free for commercial use WITH ATTRIBUTION** license.
